@@ -139,6 +139,17 @@ pre code { background: none; border: 0; padding: 0; color: inherit; }
   font-weight: 800;
 }
 .nav nav .nav-cta:hover { background: var(--accent-soft); color: var(--accent-ink); }
+.nav nav .lang-switch {
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 5px 10px;
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  line-height: 1.3;
+}
+.nav nav .lang-switch:hover { color: var(--accent); border-color: var(--accent); background: rgba(255, 146, 39, 0.08); }
 
 /* Sekcje i nagłówki */
 .hero {

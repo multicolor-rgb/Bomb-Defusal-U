@@ -1,5 +1,7 @@
 # Bomb Defusal na Nintendo Wii U
 
+**Polski** · [English](README.en.md)
+
 [![Wydanie](https://img.shields.io/github/v/release/multicolor-rgb/Bomb-Defusal-U?label=wydanie&color=ff8a1f)](https://github.com/multicolor-rgb/Bomb-Defusal-U/releases/latest)
 [![Strona projektu](https://img.shields.io/badge/strona-GitHub%20Pages-ff8a1f)](https://multicolor-rgb.github.io/Bomb-Defusal-U/)
 ![Platforma](https://img.shields.io/badge/platforma-Nintendo%20Wii%20U-ff8a1f)
@@ -8,7 +10,7 @@
 
 ![Bomb Defusal na Nintendo Wii U](assets/poster.png)
 
-[**Pobierz najnowsze wydanie**](https://github.com/multicolor-rgb/Bomb-Defusal-U/releases/latest) · [Strona projektu](https://multicolor-rgb.github.io/Bomb-Defusal-U/) · [Oryginalna gra](https://github.com/pavloant/bomb-defusal)
+[**Pobierz najnowsze wydanie**](https://github.com/multicolor-rgb/Bomb-Defusal-U/releases/latest) · [Strona projektu](https://multicolor-rgb.github.io/Bomb-Defusal-U/) · [Strona po angielsku](https://multicolor-rgb.github.io/Bomb-Defusal-U/en/) · [Oryginalna gra](https://github.com/pavloant/bomb-defusal)
 
 ## Podziękowania dla twórcy
 
@@ -128,15 +130,6 @@ Pełna lista źródeł dźwięków i czcionek znajduje się w [`game/CREDITS.md`
 
 Oryginalne repozytorium nie zawiera pliku licencji, więc prawa do oryginalnej gry i jej zasobów należą do ich autorów. Ten port jest nieoficjalny i służy do grania na własnym, zmodyfikowanym Wii U.
 
-## English summary
+## English
 
-**Bomb Defusal for Nintendo Wii U** is an unofficial fan port of [nieGRAMotny's puzzle game](https://github.com/pavloant/bomb-defusal). Huge thanks to the creator for making the game and its source available.
-
-What is new in 1.0.0:
-
-- TV + GamePad dual-screen mode: the TV shows the board and bomb, while the GamePad becomes a **BOMB KIT** with a bigger bomb, timer, rewind and plate counters, hint, and touch buttons (REWIND, RESTART, PAUSE).
-- **MIRROR** screen mode in Settings: the GamePad clones the TV at all times.
-- **English / Polish** language switch in Settings, including the GamePad view.
-- Widescreen 16:9 TV layout, new icon, clean TV/GamePad boot screens showing only the logo and bomb, and settings saved on the SD card.
-
-Download the latest release, unzip the SD-card package, copy the `wiiu` folder to the root of your SD card and launch the game from Aroma. `sd:/wiiu/libs/cafeglsl.rpl` is required. The build was tested on PC (3882 checks, 0 failures) but has not yet been run on real Wii U hardware by the porter. See [Releases](https://github.com/multicolor-rgb/Bomb-Defusal-U/releases/latest) and the [project page](https://multicolor-rgb.github.io/Bomb-Defusal-U/).
+This README is also available in [English](README.en.md). There is an English version of the [project page](https://multicolor-rgb.github.io/Bomb-Defusal-U/en/) too.
